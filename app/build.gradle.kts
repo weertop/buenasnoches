@@ -11,7 +11,7 @@ android {
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "io.github.buenasnoches"
+        applicationId = "io.github.weertop.buenasnoches"
         // Android 9: needed for the "lock screen like the power button" action.
         minSdk = 28
         targetSdk = 34

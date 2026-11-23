@@ -69,6 +69,5 @@ El proyecto ya está preparado para F-Droid: licencia MIT, sin dependencias
 propietarias, sin el bloque de metadatos de dependencias de Google, y textos de
 la ficha en `fastlane/metadata/android/`.
 
-Antes de publicar: cambia `applicationId` / `namespace` en `app/build.gradle.kts`
-a `io.github.<tu-usuario>.buenasnoches` (luego ya no se puede cambiar sin
-desinstalar).
+Identificador de la app: `io.github.weertop.buenasnoches` (no cambiarlo: las
+tablets lo tratarían como otra app distinta).
