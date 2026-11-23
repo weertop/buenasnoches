@@ -1,0 +1,1 @@
+Primera versión: temporizador con rueda, tiempos guardados, notificación con pausa y horarios semanales.

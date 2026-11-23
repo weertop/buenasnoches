@@ -1,0 +1,1 @@
+Temporizador que pausa el vídeo, baja el volumen y apaga la pantalla

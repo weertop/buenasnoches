@@ -1,0 +1,18 @@
+Para quien se queda dormido viendo series en la tablet.
+
+Elige cuánto tiempo quieres seguir viendo con una rueda o con un tiempo guardado. Cuando se acaba:
+
+* baja el volumen poco a poco,
+* pausa el vídeo que se esté reproduciendo,
+* apaga la pantalla igual que el botón de encendido (sin pedir el PIN si normalmente no lo pide).
+
+La cuenta atrás aparece en las notificaciones, con botones para pausar y detener. Desliza la notificación para cancelarla.
+
+También puedes programar horarios: por ejemplo, que la tablet se apague de lunes a viernes a la 1:30 y el fin de semana a las 4:00. Si la pantalla ya está apagada, no se vuelve a encender.
+
+Permisos:
+* Accesibilidad: solo para la acción «bloquear pantalla». La app no lee el contenido de la pantalla.
+* Notificaciones: para mostrar la cuenta atrás.
+* Alarmas exactas: para apagar a la hora justa.
+
+Sin anuncios, sin conexión a internet, sin rastreo.

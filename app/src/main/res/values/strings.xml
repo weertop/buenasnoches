@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Buenas noches</string>
+    <string name="lock_service_description">Permite que Buenas noches apague la pantalla cuando termina el temporizador, igual que al pulsar el botón de encendido. Al volver a encenderla se desbloquea como siempre. La app no lee nada de lo que aparece en pantalla.</string>
+</resources>

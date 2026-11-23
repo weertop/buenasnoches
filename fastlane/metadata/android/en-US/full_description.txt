@@ -1,0 +1,18 @@
+For people who fall asleep watching shows on a tablet.
+
+Pick how long you want to keep watching with a dial or a saved time. When time is up the app:
+
+* fades the volume down,
+* pauses whatever video is playing,
+* turns the screen off just like the power button (no forced PIN).
+
+The countdown shows in the notification shade with Pause and Stop buttons. Swipe it away to cancel.
+
+You can also set weekly schedules, e.g. turn off at 1:30 on weekdays and 4:00 on weekends. If the screen is already off, it stays off.
+
+Permissions:
+* Accessibility: only for the "lock screen" action. The app does not read screen content.
+* Notifications: to show the countdown.
+* Exact alarms: to turn off on time.
+
+No ads, no internet access, no tracking.

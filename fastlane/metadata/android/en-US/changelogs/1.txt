@@ -1,0 +1,1 @@
+First release: dial timer, saved times, notification with pause and weekly schedules.

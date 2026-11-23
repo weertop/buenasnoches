@@ -1,0 +1,1 @@
+Sleep timer that pauses video, lowers volume and turns the screen off
