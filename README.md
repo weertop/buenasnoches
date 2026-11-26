@@ -36,6 +36,8 @@ encendido (sin forzar el PIN).
 
 ## Compilar
 
+Guía completa para trabajar en local: [DESARROLLO.md](DESARROLLO.md).
+
 ```powershell
 .\gradlew.bat assembleDebug     # app\build\outputs\apk\debug\app-debug.apk
 .\gradlew.bat assembleRelease   # necesita firma, ver abajo
